@@ -10,3 +10,4 @@ __pycache__/
 data/vector_db/
 data/vector_db_backup/
 *.recovered
+data/vectors.json
