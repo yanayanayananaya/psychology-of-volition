@@ -1,0 +1,50 @@
+[
+    {
+        "source": "daignostika.pdf",
+        "parsed_file": "daignostika.txt",
+        "pages_with_text": 3,
+        "characters": 13975
+    },
+    {
+        "source": "diseases of will.pdf",
+        "parsed_file": "diseases of will.txt",
+        "pages_with_text": 7,
+        "characters": 15189
+    },
+    {
+        "source": "general_psychology.pdf",
+        "parsed_file": "general_psychology.txt",
+        "pages_with_text": 456,
+        "characters": 1007727
+    },
+    {
+        "source": "posobie_general_psychology.pdf",
+        "parsed_file": "posobie_general_psychology.txt",
+        "pages_with_text": 226,
+        "characters": 624712
+    },
+    {
+        "source": "psychology.pdf",
+        "parsed_file": "psychology.txt",
+        "pages_with_text": 104,
+        "characters": 223524
+    },
+    {
+        "source": "psychology_of_will.pdf",
+        "parsed_file": "psychology_of_will.txt",
+        "pages_with_text": 363,
+        "characters": 960712
+    },
+    {
+        "source": "qualities.pdf",
+        "parsed_file": "qualities.txt",
+        "pages_with_text": 9,
+        "characters": 36064
+    },
+    {
+        "source": "volya_general.pdf",
+        "parsed_file": "volya_general.txt",
+        "pages_with_text": 6,
+        "characters": 34841
+    }
+]
